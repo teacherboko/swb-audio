@@ -1,0 +1,61 @@
+{
+ "account": "17841449312131066",
+ "post_time": "18:00 Europe/Belgrade",
+ "days": "Mon Wed Fri",
+ "items": [
+  {
+   "id": "c02-count-to-five",
+   "folder": "social/c02-count-to-five",
+   "slides": 7,
+   "caption": "Now try it backwards: pet, četiri, tri, dva, jedan.\n\n#learnserbian #serbianlanguage #serbiannumbers #beginnerserbian #languagelearning",
+   "alt": [
+    "Glass card, slide 1 of 7: Let's count / to 5 / meaning: in Serbian",
+    "Glass card, slide 2 of 7: 1 / jedan",
+    "Glass card, slide 3 of 7: 2 / dva",
+    "Glass card, slide 4 of 7: 3 / tri",
+    "Glass card, slide 5 of 7: 4 / četiri",
+    "Glass card, slide 6 of 7: 5 / pet",
+    "Glass card, slide 7 of 7: Your turn / meaning: Say it out loud / jedan, dva, tri, / četiri, pet"
+   ],
+   "scheduled": "2026-12-21",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
+  },
+  {
+   "id": "c03-molim",
+   "folder": "social/c03-molim",
+   "slides": 5,
+   "caption": "Which meaning will you use first?\n\n#learnserbian #serbianlanguage #serbianwords #beginnerserbian #languagelearning",
+   "alt": [
+    "Glass card, slide 1 of 5: One Serbian / word, three / meanings",
+    "Glass card, slide 2 of 5: molim / meaning: please / Kafu, molim. / A coffee, please.",
+    "Glass card, slide 3 of 5: molim / meaning: you're welcome / Hvala. Molim. / Thank you. You're welcome.",
+    "Glass card, slide 4 of 5: molim? / meaning: pardon? / Said with a rising voice, when you didn't catch it.",
+    "Glass card, slide 5 of 5: molim / meaning: literally: \"I ask\" / Same word, and your tone does the rest."
+   ],
+   "scheduled": "2026-12-23",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
+  },
+  {
+   "id": "c04-a-becomes-u",
+   "folder": "social/c04-a-becomes-u",
+   "slides": 6,
+   "caption": "Which one would you order first?\n\n#learnserbian #serbianlanguage #serbiangrammar #beginnerserbian #languagelearning",
+   "alt": [
+    "Glass card, slide 1 of 6: Order coffee / like a local",
+    "Glass card, slide 2 of 6: kafa to kafu / Kafu, molim. / A coffee, please.",
+    "Glass card, slide 3 of 6: voda to vodu / Vodu, molim. / Water, please.",
+    "Glass card, slide 4 of 6: supa to supu / Supu, molim. / Soup, please.",
+    "Glass card, slide 5 of 6: a to u / Words ending in A turn into U when they're what you're ordering.",
+    "Glass card, slide 6 of 6: pivo, sok, / čaj? / meaning: No change."
+   ],
+   "scheduled": "2026-12-25",
+   "status": "ready",
+   "media_id": null,
+   "posted_at": null
+  }
+ ]
+}
