@@ -30,3 +30,22 @@ DRY RUN REPORT 2026-12-19 (nothing published to Instagram)
 FIX: open the onboard.windsor.ai link above (datasource=instagram) and
 select serbianwithboko in the marketingscolingocom workspace, then
 rerun the dry run.
+
+=== DRY RUN 2 (2026-12-19 17:02 UTC) ===
+1. GitHub: PASS
+ - Repo existed. "git pull" alone failed: "Please specify which
+   branch you want to merge with." (detached HEAD). Used
+   "git pull origin main": Already up to date.
+ - queue.json read OK: c02, c03, c04, all status ready.
+2. Windsor: PASS
+ - get_connectors returned instagram, account 17841449312131066
+   (serbianwithboko). Actions include create_carousel_post.
+3. Upload: PASS
+ - upload_files gave link, curl -F of 01..07.jpg of c02: HTTP 200.
+ - 7 connectors.windsor.ai/media/u/....jpg URLs, all 1080x1350.
+ - Links valid 30 min. Nothing published.
+4. Approval: NOT VERIFIED
+ - upload_files and get_connectors ran with no approval prompt.
+ - execute_action is in the tool list, but was deliberately not
+   called, so an unattended prompt is untested.
+5. Push: see session summary.
