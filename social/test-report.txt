@@ -1,0 +1,32 @@
+DRY RUN REPORT 2026-12-19 (nothing published to Instagram)
+
+1. GitHub access: PARTIAL PASS
+ - mcp__claude-code-remote__add_repo: not available as a tool in this
+   session (ToolSearch did not return it). Not needed: repo was already
+   checked out at /home/claude/swb-audio (full worktree, not sparse,
+   "git sparse-checkout list": fatal: this worktree is not sparse).
+ - social/queue.json read OK: 3 items, c02/c03/c04, all status ready.
+ - First item: c02-count-to-five, 7 slides (01.jpg to 07.jpg) present.
+2. Windsor tools: FAIL
+ - Tools loaded and get_connectors works, but it returns only:
+   searchconsole (sc-domain:scolingo.com). No "instagram" connector.
+3. Upload test: FAIL
+ - upload_files returned an upload link (no error).
+ - curl -F file=@01..07.jpg to it returned HTTP 400:
+   {"error":"No instagram accounts are configured for
+   marketingscolingocom. Select your accounts at
+   https://onboard.windsor.ai?datasource=instagram"}
+ - No connectors.windsor.ai/media URLs received.
+   Cause: Windsor workspace "marketingscolingocom" has no Instagram
+   account selected. Account 17841449312131066 is not linked there.
+4. Approval test: PARTIAL
+ - list_actions(instagram) works and lists create_carousel_post etc.
+ - execute_action is in the tool list (not run). Windsor docs say to
+   confirm with the user before write actions; no confirmation_token
+   needed for posts (affects_spend false). Could not verify whether
+   an approval prompt appears in unattended runs.
+5. Push: see final result in session summary.
+
+FIX: open the onboard.windsor.ai link above (datasource=instagram) and
+select serbianwithboko in the marketingscolingocom workspace, then
+rerun the dry run.
